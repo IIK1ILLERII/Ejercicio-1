@@ -108,7 +108,7 @@ $resultado = $conexion->query($sql);
 <body>
     <div class="container">
         <h1>Lista de Vehículos</h1>
-        <a href="formVehiculos.html" class="btn">Agregar Nuevo Vehículo</a>
+        <a href="index.html" class="btn">Agregar Nuevo Vehículo</a>
         
         <table>
             <thead>
